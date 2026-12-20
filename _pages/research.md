@@ -28,4 +28,4 @@ Hybrid approaches that embed machine-learnt sub-grid variability in climate mode
 Community
 ======
 * I founded and lead the Uncertainty Quantification interest group of the [Alan Turing Institute](https://www.turing.ac.uk/).
-* Associate Editor, *International Journal for Uncertainty Quantification* and *Computational Statistics and Data Analysis*.
+* Associate Editor, *International Journal for Uncertainty Quantification*.

@@ -43,7 +43,6 @@ Fellowships and visiting positions
 Editorial and service
 ======
 * Associate Editor, International Journal for Uncertainty Quantification (since 2019)
-* Associate Editor, Computational Statistics and Data Analysis (since 2015)
 * Area Editor, Simulation Modelling Practice and Theory (since 2011)
 * 2016 - 2018: Scientific Advisory Committee, UQ programme, Isaac Newton Institute
 * 2014 - 2019: Scientific Advisory Board, NordForsk programme "eScience in Climate and Environmental Research"
