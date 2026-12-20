@@ -30,7 +30,7 @@ author:
   location         : "London, UK"
   employer         : "University College London"
   uri              : "https://profiles.ucl.ac.uk/3850"
-  email            : "s.guillas@ucl.ac.uk"
+  email            : # intentionally blank: the address is revealed on the Contact page to avoid spam
 
   # Academic websites
   academia         : # URL
