@@ -15,7 +15,7 @@ author_profile: true
 **Elsewhere:** [UCL profile](https://profiles.ucl.ac.uk/3850) · [ORCID](https://orcid.org/0000-0002-3910-3408) · [GitHub](https://github.com/sguillas)
 
 <script>
-  // The address is assembled only when the button is clicked, so it never appears in the page source.
+  /* The address is assembled only when the button is clicked, so it never appears in the page source. */
   document.getElementById('email-reveal').addEventListener('click', function () {
     var user = ['s', 'guillas'].join('.');
     var host = ['ucl', 'ac', 'uk'].join('.');
